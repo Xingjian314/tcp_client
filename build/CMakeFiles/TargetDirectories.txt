@@ -1,0 +1,6 @@
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/server.dir
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/client.dir
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/edit_cache.dir
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/rebuild_cache.dir
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/server_autogen.dir
+/home/liuxingjian/Desktop/proj/tcp_client/build/CMakeFiles/client_autogen.dir

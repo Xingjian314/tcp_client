@@ -1,0 +1,22 @@
+[
+{
+  "directory": "/home/liuxingjian/Desktop/proj/tcp_client/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/liuxingjian/Desktop/proj/tcp_client/build/server_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -fPIC -std=gnu++17 -o CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.o -c /home/liuxingjian/Desktop/proj/tcp_client/build/server_autogen/mocs_compilation.cpp",
+  "file": "/home/liuxingjian/Desktop/proj/tcp_client/build/server_autogen/mocs_compilation.cpp"
+},
+{
+  "directory": "/home/liuxingjian/Desktop/proj/tcp_client/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/liuxingjian/Desktop/proj/tcp_client/build/server_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -fPIC -std=gnu++17 -o CMakeFiles/server.dir/server.cpp.o -c /home/liuxingjian/Desktop/proj/tcp_client/server.cpp",
+  "file": "/home/liuxingjian/Desktop/proj/tcp_client/server.cpp"
+},
+{
+  "directory": "/home/liuxingjian/Desktop/proj/tcp_client/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/liuxingjian/Desktop/proj/tcp_client/build/client_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -fPIC -std=gnu++17 -o CMakeFiles/client.dir/client_autogen/mocs_compilation.cpp.o -c /home/liuxingjian/Desktop/proj/tcp_client/build/client_autogen/mocs_compilation.cpp",
+  "file": "/home/liuxingjian/Desktop/proj/tcp_client/build/client_autogen/mocs_compilation.cpp"
+},
+{
+  "directory": "/home/liuxingjian/Desktop/proj/tcp_client/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/liuxingjian/Desktop/proj/tcp_client/build/client_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -fPIC -std=gnu++17 -o CMakeFiles/client.dir/client.cpp.o -c /home/liuxingjian/Desktop/proj/tcp_client/client.cpp",
+  "file": "/home/liuxingjian/Desktop/proj/tcp_client/client.cpp"
+}
+]
